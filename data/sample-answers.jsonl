@@ -1,0 +1,8 @@
+{"id":"rc-1","task":"rc-lowpass","answer":{"R_ohm":15000,"C_farad":1e-8},"claimed":1061.0}
+{"id":"rc-2","task":"rc-lowpass","answer":{"R_ohm":1600,"C_farad":1e-7},"claimed":995.0}
+{"id":"rc-3","task":"rc-lowpass","answer":{"R_ohm":16000,"C_farad":1e-8},"claimed":995.0}
+{"id":"rc-4","task":"rc-lowpass","answer":{"R_ohm":1500},"claimed":1000}
+{"id":"beam-1","task":"cantilever-beam","answer":{"width_m":0.02,"height_m":0.02},"claimed":0.0009}
+{"id":"beam-2","task":"cantilever-beam","answer":{"width_m":0.02,"height_m":0.03},"claimed":0.00094}
+{"id":"beam-3","task":"cantilever-beam","answer":{"width_m":0.03,"height_m":0.03},"claimed":0.0005}
+{"id":"rc-5","task":"rc-lowpass","answer":{"R_ohm":3300,"C_farad":4.7e-8},"claimed":1026}
